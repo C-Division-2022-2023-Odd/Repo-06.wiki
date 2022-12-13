@@ -1,0 +1,5 @@
+[SCARECROW BY MALLIKARJUN](https://nevonprojects.com/solar-scarecrow-project/)
+[SCARECROW BY MALLIKARJUN](https://youtu.be/X3mqwi-8XrU)
+[SCARECROW BY AKASH](https://youtu.be/eMvCTj7zOjs)
+[SCARECROW BY AKASH](https://youtu.be/zzGD2hAxJ6M)
+[SCARECROW BY SAMPATH](https://www.researchgate.net/publication/360463676_AUTOMATIC_SCARECROW)
