@@ -16,3 +16,6 @@
 |PORTABILITY|3|||||
 |USE OF STANDARD PARTS|1|||||
 |COAST|5|||||
+|SCORE(+)|||||
+|SCORE(-)|||||
+|TOTAL||||||
