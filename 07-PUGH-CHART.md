@@ -11,11 +11,11 @@
 7.2 PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN FIGURES
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
-|SAFETY|4|||||
-|EASE OF USE|2|||||
-|PORTABILITY|3|||||
-|USE OF STANDARD PARTS|1|||||
-|COAST|5|||||
-|SCORE(+)|||||
-|SCORE(-)|||||
-|TOTAL||||||
+|SAFETY|4|+|++|Datum|+|
+|EASE OF USE|2|+|+|Datum|+|
+|PORTABILITY|3|-|-|Datum|+|
+|USE OF STANDARD PARTS|1|+|-|Datum|++|
+|COAST|5|++|+|Datum|-|
+|SCORE(+)||12|15||11|
+|SCORE(-)||3|4||5|
+|TOTAL||15|19||16|
