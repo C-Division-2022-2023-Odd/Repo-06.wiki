@@ -14,5 +14,10 @@ support pin by akash  & mallikarjun
 ![Screenshot_20230130_195622](https://user-images.githubusercontent.com/119591303/215510745-b383de3b-9e4c-4347-9f03-5cad2e8c42fd.png)
 
 
+hand part by akash  & mallikarjun
+![Screenshot_20230130_202521](https://user-images.githubusercontent.com/119591303/215511936-a3b01d8c-3aaf-482d-a896-8eb4f8f2ea28.png)
+
+
+
 
 
