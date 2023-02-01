@@ -15,9 +15,8 @@ support pin by akash  & mallikarjun
 
 
 hand part by akash  & mallikarjun
-![Screenshot_20230130_202521](https://user-images.githubusercontent.com/119591303/215511936-a3b01d8c-3aaf-482d-a896-8eb4f8f2ea28.png)
+![Screenshot_20230130_202521](https://user-images.githubusercontent.com/119591303/215511936-a3b01d8c-3aaf-482d-a896-8eb4f8f2ea28.png
 
+ELECTRICAL COMPONENTS AND CIRCUIT MODEL BY ANIL
 
-
-
-
+![electric circuit component](https://user-images.githubusercontent.com/119590732/216080083-22700edb-ff6c-4206-917a-c1b4fda94d28.png)
