@@ -19,4 +19,5 @@ hand part by akash  & mallikarjun
 
 ELECTRICAL COMPONENTS AND CIRCUIT MODEL BY ANIL
 
-![electric circuit component](https://user-images.githubusercontent.com/119590732/216080083-22700edb-ff6c-4206-917a-c1b4fda94d28.png)
+![GITHUB UPLOAD](https://user-images.githubusercontent.com/119590732/216082724-3cc0cab0-734b-4741-9777-16ff21689fba.png)
+
